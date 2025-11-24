@@ -1,0 +1,162 @@
+:root {
+  --Blue-100: hsl(225, 100%, 94%);
+  --Blue-700: hsl(245, 75%, 52%);
+  --Blue-50: hsl(225, 100%, 98%);
+  --Gray-600: hsl(224, 23%, 55%);
+  --Blue-950: hsl(223, 47%, 23%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--Blue-100);
+  background-image: url(images/pattern-background-desktop.svg);
+  background-repeat: no-repeat;
+  background-size: 100% auto;
+  background-position: top center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Red Hat Display", sans-serif;
+}
+
+/* Main Container */
+.container {
+  background-color: white;
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 30px;
+}
+
+.hero-image {
+  width: 100%;
+}
+
+.hero-image img {
+  width: 100%;
+  display: block;
+}
+
+.summary-part {
+  text-align: center;
+  padding: 30px 30px 10px 30px;
+}
+
+.summary-part h1 {
+  color: var(--Blue-950);
+  font-weight: 900;
+  margin-bottom: 15px;
+}
+
+.summary {
+  color: var(--Gray-600);
+  line-height: 1.6;
+  font-size: 16px;
+}
+
+/* ORDER BOX */
+.order-part {
+  background-color: var(--Blue-50);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 85%;
+  margin: 20px 0;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+.plan-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.plan-info h2 {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--Blue-950);
+}
+
+.plan-info p {
+  color: var(--Gray-600);
+  font-size: 14px;
+}
+
+/* CHANGE LINK */
+.change-btn {
+  color: var(--Blue-700);
+  font-weight: 700;
+  font-size: 14px;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.change-btn:hover {
+  text-decoration: none;
+  color: hsla(245, 75%, 52%, 0.7);
+}
+
+/* BUTTONS CONTAINER */
+.buttons-container {
+  width: 85%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* MAIN BUTTON */
+.main-btn {
+  background-color: var(--Blue-700);
+  color: white;
+  width: 100%;
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 900;
+  font-size: 15px;
+  box-shadow: 0 15px 20px hsla(245, 75%, 52%, 0.2);
+  transition: all 0.3s ease;
+}
+
+.main-btn:hover {
+  background-color: hsla(245, 75%, 52%, 0.7);
+  transform: translateY(-2px);
+}
+
+/* CANCEL BUTTON */
+.cancel-btn {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  color: var(--Gray-600);
+  font-weight: 900;
+  font-size: 15px;
+  width: 100%;
+}
+
+.cancel-btn:hover {
+  color: var(--Blue-950);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  body {
+    background-image: url(images/pattern-background-mobile.svg);
+    background-size: 100% auto;
+    background-position: top center;
+  }
+}
